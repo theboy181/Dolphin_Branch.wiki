@@ -1,1 +1,1 @@
-This is for the lulz!
+for the lulz!
